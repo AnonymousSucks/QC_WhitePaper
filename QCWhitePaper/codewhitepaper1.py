@@ -38,7 +38,7 @@ surface = surface.ffill().bfill()
 base_surface = surface.values.astype(np.float64)
 nK, nT = base_surface.shape
 
-=
+# ============================================================
 # 2. SYNTHETIC MULTI-DAY HISTORY
 # ============================================================
 
@@ -398,3 +398,4 @@ plt.suptitle("Best, Median, and Worst VAE Volatility Surface Reconstructions",
              fontsize=14)
 plt.tight_layout(rect=[0, 0, 1, 0.96])
 plt.show()
+
